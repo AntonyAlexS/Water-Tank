@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.input-section {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 300px;
+    padding: 5px;
+}
+
+button {
+    padding: 6px 12px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+#grid {
+    display: flex;
+    grid-auto-flow: column;
+    gap: 0;
+    align-items: end;
+    margin-top: 20px;
+}
+
+.column {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.cell {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #ccc;
+}
+
+.block {
+    background-color: #FFD700; /* yellow */
+}
+
+.water {
+    background-color: #00BFFF; /* blue */
+}
+
+.empty {
+    background-color: #fff;
+}
